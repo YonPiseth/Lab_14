@@ -19,16 +19,16 @@ dart run main.dart
 ## Screenshots
 
 ### Storage Selection
-![Storage Selection](image/Storage.png)
+![Storage Selection](Lab_14/image/Storage.png)
 
 ### Main Menu
-![Start Screen](image/start.png)
+![Start Screen](Lab_14/image/start.png)
 
 ### Add Student
-![Add Student](image/Add.png)
+![Add Student](Lab_14/image/Add.png)
 
 ### List All Students
-![List All Students](image/listall.png)
+![List All Students](Lab_14/image/listall.png)
 
 ### Delete Student
-![Delete Student](image/Delete.png)
+![Delete Student](Lab_14/image/Delete.png)
